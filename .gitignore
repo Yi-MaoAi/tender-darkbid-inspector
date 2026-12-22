@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log
+# 用户上传的真实招标文件/投标文件不应进入仓库
+*.doc
+*.docx
+*.pdf
+!assets/demo/*.docx
+!assets/demo/*.pdf

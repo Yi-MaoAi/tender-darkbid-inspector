@@ -1,0 +1,13 @@
+GovDarkBidCheck (政府采购暗标清标工具)
+Copyright (c) 2026 KouZiQiang. All rights reserved.
+
+本软件依据《GovDarkBidCheck Non-Commercial & Commercial License v1.0》
+发布：源码公开，非商用免费，商用需书面授权（lyxiaokou@126.com）。
+详见 LICENSE 文件。
+
+作者：KouZiQiang
+授权与联系：lyxiaokou@126.com
+
+本软件不含任何第三方的招标文件或投标文件原文；
+assets/demo/ 下所有样例均为程序生成的脱敏样例。
+Python 标准库运行时依赖不属于本软件著作权范围，遵循其各自许可。

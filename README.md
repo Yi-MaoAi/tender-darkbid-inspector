@@ -1,8 +1,11 @@
-# gov-dark-bid-check · 政府采购暗标清标工具
+# tender-darkbid-inspector · 项目招标（暗标）清标格式检查
 
-> 上传招标文件 + 暗标投标文件 → 按招标文件暗标格式要求逐项检查 → 输出检查报告
+> Tender Dark-Bid Format Inspector — 上传招标文件 + 暗标投标文件 → 按招标文件暗标格式要求逐项检查 → 输出检查报告
 
-一个面向政府采购暗标投标人的开源 Skill：源码公开，非商用免费，**商用需书面授权**。
+一个面向项目招标暗标投标人的 Skill：源码公开，非商用免费，**商用需书面授权**。
+
+- 中文名：项目招标（暗标）清标格式检查
+- 英文名：**Tender Dark-Bid Format Inspector**（Skill / 仓库 ID：`tender-darkbid-inspector`）
 
 ## 快速使用
 
@@ -27,7 +30,7 @@
 ## 仓库结构
 
 ```text
-gov-dark-bid-check/
+tender-darkbid-inspector/
 ├── SKILL.md                      # 智能体入口：触发词、工作流、四态判定、硬纪律
 ├── references/
 │   ├── check-checklist.md        # A/B/C/D 四层检查口径与字段对应
@@ -98,15 +101,15 @@ Copyright (c) 2026 KouZiQiang. All rights reserved.
 **推送命令**（将 `<your-username>` 替换为你的 GitHub 用户名）：
 
 ```bash
-cd gov-dark-bid-check
-git remote add origin https://github.com/<your-username>/gov-dark-bid-check.git
+cd tender-darkbid-inspector
+git remote add origin https://github.com/<your-username>/tender-darkbid-inspector.git
 git push -u origin main
 git push origin v0.1.0
 ```
 
 在 GitHub 新建仓库时建议：
-- 描述：`政府采购暗标格式与身份泄露自查 Skill｜按招标要求逐项检查并输出报告`
-- Topics：`government-procurement`、`bid-check`、`skill`、`compliance`、`docx`、`pdf`
+- 描述：`项目招标（暗标）清标格式检查 Skill｜Tender Dark-Bid Format Inspector｜按招标要求逐项检查并输出报告`
+- Topics：`tender`、`dark-bid`、`bid-format-check`、`skill`、`compliance`、`docx`、`pdf`
 - 不勾选「Add a license file」（仓库已有自定义 `LICENSE`）
 - 发布 Release `v0.1` 并在说明中重复商用授权提示
 

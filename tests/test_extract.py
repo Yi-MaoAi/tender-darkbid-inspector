@@ -195,7 +195,7 @@ class MiscTest(unittest.TestCase):
             import json
             with open(out, encoding="utf-8") as fh:
                 data = json.load(fh)
-            self.assertEqual(data["schema"], "gov-dark-bid-check/extract@1")
+            self.assertEqual(data["schema"], "tender-darkbid-inspector/extract@1")
 
 
 if __name__ == "__main__":

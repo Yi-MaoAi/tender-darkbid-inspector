@@ -2,7 +2,7 @@
 
 ## 贡献许可
 向本仓库提交 Pull Request、补丁、规则口径或代码贡献，即视为你同意
-该贡献依据 `LICENSE`（GovDarkBidCheck Non-Commercial & Commercial License v1.0）
+该贡献依据 `LICENSE`（TenderDarkBidInspector Non-Commercial & Commercial License v1.0）
 授权权利人及全体使用者使用，并确认你拥有相应权利、不侵犯第三方权益。
 
 ## 欢迎的贡献

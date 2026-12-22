@@ -6,7 +6,7 @@
 | 招标文件 | 招标文件-脱敏样例.docx |
 | 暗标投标文件 | 暗标投标文件-违规样例.docx |
 | 检查时间 | 2026-12-22T15:40:00+08:00 |
-| 工具 | gov-dark-bid-check v0.1 |
+| 工具 | tender-darkbid-inspector v0.1 |
 
 ## 结论
 

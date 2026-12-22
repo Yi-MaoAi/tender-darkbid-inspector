@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""gov-dark-bid-check · 文档事实提取器（P1）
+"""tender-darkbid-inspector · 文档事实提取器（P1）
 
 只提取客观事实：正文文本、段落样式/字体/字号/行距/对齐、页边距、页眉页脚、
 页码域、隐藏文字、修订、批注、内嵌对象、超链接、图片 EXIF、文档属性；
@@ -26,8 +26,8 @@ from collections import Counter
 from datetime import datetime
 from xml.etree import ElementTree as ET
 
-SCHEMA = "gov-dark-bid-check/extract@1"
-TOOL = "gov-dark-bid-check v0.1"
+SCHEMA = "tender-darkbid-inspector/extract@1"
+TOOL = "tender-darkbid-inspector v0.1"
 
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 R_NS = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
@@ -1911,7 +1911,7 @@ def _decode_text_bytes(data: bytes) -> str:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="gov-dark-bid-check 文档事实提取器")
+    ap = argparse.ArgumentParser(description="tender-darkbid-inspector 文档事实提取器")
     ap.add_argument("file", help="待提取文件（.docx / .pdf / .txt / .md）")
     ap.add_argument("-o", "--output", help="写入 JSON 结果文件（默认打印到 stdout）")
     ap.add_argument("--text", help="额外写入纯文本文件路径")

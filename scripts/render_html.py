@@ -246,8 +246,8 @@ def render(check: dict) -> str:
     body = f"""
 <div class="shell" id="top">
   <aside>
-    <div class="brand"><i></i>暗标清标</div>
-    <div class="ver">gov-dark-bid-check v0.1</div>
+    <div class="brand"><i></i>暗标清标格式检查</div>
+    <div class="ver">tender-darkbid-inspector v0.1</div>
     <nav>{nav_html}</nav>
     <div class="hint">判定四态：通过 / 不通过 / 待人工核 / 不适用。<br>待人工核 ≠ 通过。<br>每条结论均附招标文件出处。</div>
   </aside>
@@ -279,7 +279,7 @@ def render(check: dict) -> str:
       <div class="panel"><div class="bars">{bars_html}</div></div>
     </section>
     {notes_section}
-    <footer><span>gov-dark-bid-check v0.1 · 仅作递交前格式辅助自查，不构成法律意见，不替代评标委员会判定。</span><span>单文件离线可看 · 按 Ctrl+P 可打印</span></footer>
+    <footer><span>tender-darkbid-inspector v0.1 · 仅作递交前格式辅助自查，不构成法律意见，不替代评标委员会判定。</span><span>单文件离线可看 · 按 Ctrl+P 可打印</span></footer>
   </main>
 </div>"""
 

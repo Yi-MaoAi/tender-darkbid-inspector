@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""gov-dark-bid-check · 生成全脱敏演示样例（docx / txt）
+"""tender-darkbid-inspector · 生成全脱敏演示样例（docx / txt）
 
 生成文件位于 assets/demo/ ：
   - 招标文件-脱敏样例.docx

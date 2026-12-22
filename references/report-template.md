@@ -6,7 +6,7 @@
 
 ```json
 {
-  "schema": "gov-dark-bid-check/report@1",
+  "schema": "tender-darkbid-inspector/report@1",
   "project": "项目名称（可留空）",
   "generated_at": "2026-12-22T15:30:00+08:00",
   "files": {
@@ -68,7 +68,7 @@
 | 招标文件 | {files.tender.name} |
 | 暗标投标文件 | {files.bid.name} |
 | 检查时间 | {generated_at} |
-| 工具 | gov-dark-bid-check v0.1 |
+| 工具 | tender-darkbid-inspector v0.1 |
 
 ## 结论
 

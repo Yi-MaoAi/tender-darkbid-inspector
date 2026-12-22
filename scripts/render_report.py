@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""gov-dark-bid-check · 检查报告渲染器
+"""tender-darkbid-inspector · 检查报告渲染器
 
-读取 check.json（schema: gov-dark-bid-check/report@1），渲染为 Markdown 检查报告。
+读取 check.json（schema: tender-darkbid-inspector/report@1），渲染为 Markdown 检查报告。
 只做排版与统计，不做判定；判定由 check.json 提供。
 
 用法：
@@ -80,7 +80,7 @@ def render(check: dict) -> str:
     L.append("| 招标文件 | %s |" % _cell(tender))
     L.append("| 暗标投标文件 | %s |" % _cell(bid))
     L.append("| 检查时间 | %s |" % _cell(generated))
-    L.append("| 工具 | gov-dark-bid-check v0.1 |")
+    L.append("| 工具 | tender-darkbid-inspector v0.1 |")
     L.append("")
 
     # ── 结论（先报坏消息）────────────────────────────────────────
@@ -221,7 +221,7 @@ def _basis(it: dict, with_quote: bool = True) -> str:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="gov-dark-bid-check 检查报告渲染器")
+    ap = argparse.ArgumentParser(description="tender-darkbid-inspector 检查报告渲染器")
     ap.add_argument("check", help="check.json 路径")
     ap.add_argument("-o", "--output", help="输出 Markdown 报告文件；缺省输出到 stdout")
     args = ap.parse_args(argv)

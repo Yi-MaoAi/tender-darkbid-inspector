@@ -91,27 +91,16 @@ Copyright (c) 2026 KouZiQiang. All rights reserved.
 > **许可提示**：本仓库采用 Source-Available 双轨许可（源码公开，非 OSI 开源许可）。
 > 若希望完全 OSI 开源、允许自由商用，可将 `LICENSE` 替换为 MIT 全文并同步更新本节。
 
-## 发布到 GitHub
+## 在线仓库与安装
 
-**发布前检查（已完成）**：
-- `LICENSE`、`NOTICE`、`README.md`、`SECURITY.md` 已填入署名 `KouZiQiang` 与邮箱 `lyxiaokou@126.com`
+- GitHub：<https://github.com/Yi-MaoAi/tender-darkbid-inspector>
+- 最新版本：[`v0.1.0`](https://github.com/Yi-MaoAi/tender-darkbid-inspector/releases/tag/v0.1.0)
+- 安装到 WorkBuddy：下载仓库（或 Release 资产 zip）→「技能」→ 添加技能 → 上传 `tender-darkbid-inspector` 文件夹/zip → 新开会话
+
+**发布记录**：
+- `LICENSE`、`NOTICE`、`README.md`、`SECURITY.md` 署名 `KouZiQiang` / `lyxiaokou@126.com`
 - `assets/demo/` 全部样例由 `make_demo.py` 程序生成，已脱敏，无真实招标文件与投标人信息
-- 单元测试与回归通过（`python -m unittest discover -s tests`）
-
-**推送命令**（将 `<your-username>` 替换为你的 GitHub 用户名）：
-
-```bash
-cd tender-darkbid-inspector
-git remote add origin https://github.com/<your-username>/tender-darkbid-inspector.git
-git push -u origin main
-git push origin v0.1.0
-```
-
-在 GitHub 新建仓库时建议：
-- 描述：`项目招标（暗标）清标格式检查 Skill｜Tender Dark-Bid Format Inspector｜按招标要求逐项检查并输出报告`
-- Topics：`tender`、`dark-bid`、`bid-format-check`、`skill`、`compliance`、`docx`、`pdf`
-- 不勾选「Add a license file」（仓库已有自定义 `LICENSE`）
-- 发布 Release `v0.1` 并在说明中重复商用授权提示
+- 单元测试与 CI 通过（`python -m unittest discover -s tests`）
 
 ## 免责声明
 
